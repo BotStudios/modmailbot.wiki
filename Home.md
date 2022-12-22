@@ -7,3 +7,5 @@ Welcome to the wiki page for [BotStudios/modmailbot](https://github.com/BotStudi
 - 📑 [**Credits**](./credits)
 - 🌀 [**Miscellaneous**](./Miscellaneous)
 - 🎨 [**Plugins**](./plugins)
+
+> Support for `discord.js@v14` is current on [dev branch](https://github.com/BotStudios/modmailbot/tree/dev) *(unstable)* 
